@@ -1,0 +1,177 @@
+paper
+results
+ICLR committee final
+work
+CNN
+Fig
+added Table
+symbol
+Goodfellow
+xx.xx
+authors only pruning
+GRACH
+NVI
+them.
+ICLR
+Dec
+authors
+section
+Table
+conference
+experiments
+missing
+Data
+proposed model
+approach
+neural network
+review
+Jan
+limited
+bit
+hard
+LSTM
+machine learning papers
+small
+Nov
+show
+figures
+language
+input
+dont
+analysis
+George Philipp ICLR
+word embeddings
+text
+Minor Issues Figure
+final
+architecture
+representation learning
+RNNs
+error
+size
+authors previous algorithm
+obvious
+fact
+model question groups
+follows
+Summary Authors investigate
+learning model specifically
+Sentiment Treebank Table
+papers main contribution
+easy
+RNN RNN LDA
+end
+step
+theoretical
+GRU
+standard RNN
+previous papers GGSNN
+policy
+text classification model
+related work claim
+Softmax
+manifold
+English data strongly
+Chinese Word Segmentation
+CCA
+suggest
+pruning method
+critical missing baseline
+typos
+NLP tasks
+discuss
+adversarial
+dialogue
+sparse autoencoder
+difficult to follow
+model character based
+data regime.The author
+PTB
+briefly
+clarify
+SFNN
+simplified Chinese
+Similar problems
+results follows Binomialnte
+Good
+ASR baselines Reviewer
+multilayer neural
+LSTMs Monte Carlo
+roughly
+review analysis applications
+show qualitative results
+small Singlish treebank
+unlabeled data
+lower bound
+adds
+formula
+stateoftheart models reported
+unknown
+tasks makes
+model
+paper proposes
+paper Nice paper
+Paper Summary Authors
+figure
+method
+proposed
+training
+neural networks
+performance
+related work
+tasks
+neural
+ICLR paper
+comparison
+Baseline
+problem
+line
+experiment results section
+minor
+point
+set
+generative models
+discussion
+Questions Interesting papers
+Information
+based
+number
+language model model
+time
+prior work
+standard RNN models
+make
+Feb
+proposed approach
+main
+evaluation
+learning experiments Section
+neural language model
+algorithm
+authors previous work
+datasets
+True
+representation
+RNN
+standard
+follow
+similar
+Paper Table
+idea
+difficult
+parameters
+paper presents methods
+previous
+claim
+space
+weak
+ICLR community
+CNN models
+confusing
+system
+authors show results
+features
+needed
+understand
+network model
+terms
