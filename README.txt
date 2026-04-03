@@ -1,10 +1,10 @@
-# 📄 Peer Reviews in NLP: Content Analysis
+# Peer Reviews in NLP: Content Analysis
 
 This repository contains code and data processing workflows for analysing the **content of peer reviews** in the field of Natural Language Processing (NLP). The project focuses on identifying **recurring criticism and praise** in scientific reviews to better understand evaluation patterns in academic publishing.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project addresses the following research questions:
 
@@ -15,7 +15,7 @@ The analysis is conducted on NLP-related peer reviews to provide domain-specific
 
 ---
 
-## 📊 Dataset: PeerRead
+## Dataset: PeerRead
 
 The project uses the **PeerRead dataset** which contains peer reviews from major NLP conferences.
 
@@ -44,7 +44,7 @@ The project uses the **PeerRead dataset** which contains peer reviews from major
 
 ---
 
-## ⚙️ Data Processing Pipeline
+## Data Processing Pipeline
 
 All preprocessing was implemented in **Python (Jupyter Notebook)** using:
 
@@ -98,7 +98,7 @@ All preprocessing was implemented in **Python (Jupyter Notebook)** using:
 
 ---
 
-## 🔍 Analysis Methods
+## Analysis Methods
 
 Two complementary approaches were applied:
 
@@ -154,7 +154,7 @@ Keyword extraction was performed using the **YAKE!** algorithm.
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 ├── Reviews_Data/						# Raw dataset
